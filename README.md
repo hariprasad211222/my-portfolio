@@ -1,4 +1,4 @@
-# Haris Portfolio — Interactive React & Three.js Portfolio
+# Hari Portfolio — Interactive React & Three.js Portfolio
 
 An interactive **Software Developer & Game Developer** portfolio built with **React 18**, **Vite**, **Three.js**, **GSAP**, **Lenis**, **Canvas 2D**, and the **Web Audio API** for **Hari Prasad** (B.Tech CSBS student & aspiring entrepreneur).
 
