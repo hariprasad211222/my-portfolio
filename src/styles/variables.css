@@ -1,0 +1,75 @@
+:root {
+    --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-heading: 'Space Grotesk', sans-serif;
+    --font-display: 'Syne', sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+    --font-space: 'Space Grotesk', sans-serif;
+
+    --theme-transition: background-color 0.4s ease, border-color 0.4s ease, color 0.4s ease, box-shadow 0.4s ease;
+    --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+    --ease-in-out-smooth: cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+body[data-theme='crimson'],
+:root {
+    --bg-color: #03050a;
+    --bg-secondary: #080c16;
+    --surface-color: rgba(15, 23, 42, 0.55);
+    --surface-border: rgba(255, 255, 255, 0.08);
+    --surface-hover: rgba(225, 29, 72, 0.12);
+
+    --text-color: #f8fafc;
+    --text-muted: #94a3b8;
+    --text-dim: #64748b;
+
+    --accent-primary: #e11d48;
+    --accent-primary-hover: #f43f5e;
+    --accent-secondary: #38bdf8;
+    --accent-glow: rgba(225, 29, 72, 0.45);
+    --accent-rgb: 225, 29, 72;
+
+    --metallic-gradient: linear-gradient(180deg, #ffffff 0%, #cbd5e1 45%, #94a3b8 55%, #475569 100%);
+    --card-border-glow: 0 0 25px rgba(225, 29, 72, 0.3);
+}
+
+body[data-theme='cyan'] {
+    --bg-color: #020617;
+    --bg-secondary: #060f26;
+    --surface-color: rgba(6, 182, 212, 0.06);
+    --surface-border: rgba(6, 182, 212, 0.18);
+    --surface-hover: rgba(6, 182, 212, 0.15);
+
+    --text-color: #f1f5f9;
+    --text-muted: #94a3b8;
+    --text-dim: #64748b;
+
+    --accent-primary: #06b6d4;
+    --accent-primary-hover: #22d3ee;
+    --accent-secondary: #8b5cf6;
+    --accent-glow: rgba(6, 182, 212, 0.5);
+    --accent-rgb: 6, 182, 212;
+
+    --metallic-gradient: linear-gradient(180deg, #ffffff 0%, #a5f3fc 45%, #38bdf8 65%, #1e40af 100%);
+    --card-border-glow: 0 0 25px rgba(6, 182, 212, 0.35);
+}
+
+body[data-theme='emerald'] {
+    --bg-color: #020a05;
+    --bg-secondary: #05160b;
+    --surface-color: rgba(16, 185, 129, 0.06);
+    --surface-border: rgba(16, 185, 129, 0.2);
+    --surface-hover: rgba(16, 185, 129, 0.15);
+
+    --text-color: #f0fdf4;
+    --text-muted: #86efac;
+    --text-dim: #4ade80;
+
+    --accent-primary: #10b981;
+    --accent-primary-hover: #34d399;
+    --accent-secondary: #84cc16;
+    --accent-glow: rgba(16, 185, 129, 0.5);
+    --accent-rgb: 16, 185, 129;
+
+    --metallic-gradient: linear-gradient(180deg, #ffffff 0%, #bbf7d0 45%, #4ade80 65%, #166534 100%);
+    --card-border-glow: 0 0 25px rgba(16, 185, 129, 0.4);
+}
